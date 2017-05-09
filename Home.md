@@ -4,7 +4,7 @@ Computer Graphic - Java OpenGL - Student project (PGRF3 - FIM - UHK) - Shaders -
 
 Date: 2016
 
-![](http://soucera.rajce.idnes.cz/Projects/#shaders_01.jpg)
+![](http://img20.rajce.idnes.cz/d2001/14/14022/14022602_a002a352a8d2ce3a7fc8d63dfe3d27aa/images/shaders_01.jpg?ver=0)
 
-![](http://soucera.rajce.idnes.cz/Projects/#shaders_02.jpg)
+![](http://img20.rajce.idnes.cz/d2001/14/14022/14022602_a002a352a8d2ce3a7fc8d63dfe3d27aa/images/shaders_02.jpg?ver=0)
 
